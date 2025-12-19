@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Filter for UVC (USB Video Class) devices -->
+    <!-- This will match most USB video capture cards and webcams -->
+    <usb-device class="239" subclass="2" protocol="1" />
+    
+    <!-- Alternative: Match any USB device (use with caution) -->
+    <!-- <usb-device /> -->
+</resources>

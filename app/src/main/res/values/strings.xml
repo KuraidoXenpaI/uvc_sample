@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DSLR Camera</string>
+    <string name="waiting_for_camera">Waiting for USB camera…</string>
+    <string name="camera_connected">Camera connected</string>
+    <string name="camera_disconnected">Camera disconnected</string>
+    <string name="permission_denied">USB permission denied</string>
+    <string name="camera_opened">Camera opened successfully</string>
+    <string name="camera_error">Camera error occurred</string>
+    <string name="start_preview">Start Preview</string>
+    <string name="stop_preview">Stop Preview</string>
+</resources>
